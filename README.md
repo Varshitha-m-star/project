@@ -1,6 +1,6 @@
 # project
 <h1 align="center">
-  <b>Abhigyan Trips</b>
+  <b>Varshitha M</b>
 </h1>
 
 Heya! Varshitha M, a student currently living in Banglore, India. I'm preparing for 
